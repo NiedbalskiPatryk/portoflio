@@ -20,7 +20,7 @@ const SECTION_KEYS = [
 ] as const;
 
 const LINKEDIN_URL = "https://www.linkedin.com/in/patryk-niedbalski/";
-const EMAIL = "patrykitpapi@gmail.com";
+const EMAIL = "kontakt@itpapi.pl";
 
 export async function generateMetadata({
   params,

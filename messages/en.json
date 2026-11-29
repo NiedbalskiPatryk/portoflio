@@ -95,7 +95,8 @@
     "links": {
       "website": "Website",
       "appStore": "App Store",
-      "googlePlay": "Google Play"
+      "googlePlay": "Google Play",
+      "preview": "Preview"
     },
     "items": {
       "parkiza": {
@@ -121,8 +122,21 @@
         "summary": "A marketplace where players buy and sell CS:GO skins. Inventory updates in real time and every transaction is secured.",
         "role": "Tech Lead",
         "kind": "Marketplace"
+      },
+      "saska": {
+        "name": "Saska Studio",
+        "summary": "A website for a Warsaw recording studio: bold typography, the studio's atmosphere and a simple path to booking a session.",
+        "role": "Freelance project",
+        "kind": "Recording studio"
+      },
+      "naked": {
+        "name": "Naked Food",
+        "summary": "A magazine-style website for a catering company with character: an offer in four categories, a gallery of past events and contact for event enquiries.",
+        "role": "Freelance project",
+        "kind": "Catering"
       }
     },
+    "inProgress": "In progress",
     "roleLabel": "My role",
     "headingAccent": "I show.",
     "selected": "Selected project: {name}",
@@ -182,7 +196,7 @@
       },
       "status": {
         "success": "Thanks! Your message has arrived - I'll get back to you soon. I've also sent a confirmation to your email.",
-        "error": "Your message couldn't be sent. Please email me directly at patrykitpapi@gmail.com or call +48 507 486 286."
+        "error": "Your message couldn't be sent. Please email me directly at kontakt@itpapi.pl or call +48 507 486 286."
       },
       "privacyNotice": "The data controller is Patryk Niedbalski. Details in the <link>privacy policy</link>."
     },
@@ -1093,7 +1107,7 @@
     "sections": {
       "controller": {
         "heading": "1. Data controller",
-        "body": "The controller of your personal data is Patryk Niedbalski, Tax ID (NIP): 1132813373, Warsaw, Poland (ITPapi, www.itpapi.pl).\n\nContact for data protection matters: patrykitpapi@gmail.com."
+        "body": "The controller of your personal data is Patryk Niedbalski, Tax ID (NIP): 1132813373, Warsaw, Poland (ITPapi, www.itpapi.pl).\n\nContact for data protection matters: kontakt@itpapi.pl."
       },
       "data": {
         "heading": "2. What data I collect and why",
@@ -1117,7 +1131,7 @@
       },
       "rights": {
         "heading": "7. Your rights",
-        "body": "You have the right to access, rectify and erase your data, to restrict processing, to data portability, and to object to processing based on legitimate interest.\n\nWhere processing is based on consent, you may withdraw it at any time without affecting the lawfulness of processing carried out before withdrawal.\n\nYou also have the right to lodge a complaint with the President of the Personal Data Protection Office (UODO), ul. Stawki 2, 00-193 Warsaw, Poland.\n\nTo exercise your rights, email patrykitpapi@gmail.com."
+        "body": "You have the right to access, rectify and erase your data, to restrict processing, to data portability, and to object to processing based on legitimate interest.\n\nWhere processing is based on consent, you may withdraw it at any time without affecting the lawfulness of processing carried out before withdrawal.\n\nYou also have the right to lodge a complaint with the President of the Personal Data Protection Office (UODO), ul. Stawki 2, 00-193 Warsaw, Poland.\n\nTo exercise your rights, email kontakt@itpapi.pl."
       },
       "voluntary": {
         "heading": "8. Providing data is voluntary",
@@ -1154,11 +1168,6 @@
         "text": "I deploy the site to your domain and check that everything works."
       }
     }
-  },
-  "mobileCta": {
-    "label": "Quick contact",
-    "text": "Got a project?",
-    "button": "Message me"
   },
   "estimate": {
     "heading": "What do you need?",
