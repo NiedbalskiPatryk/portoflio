@@ -80,6 +80,9 @@ export async function generateMetadata({
     "TypeScript",
     "Node.js",
     "Tworzenie stron internetowych",
+    "Strony internetowe Warszawa",
+    "Automatyzacja procesów w firmie",
+    "Systemy dla firm",
     "Tworzenie aplikacji webowych",
     "Freelancer IT",
     "Warszawa",
@@ -111,8 +114,8 @@ export async function generateMetadata({
     openGraph: {
       type: "website",
       locale: locale === "pl" ? "pl_PL" : "en_US",
-      url: BASE_URL,
-      siteName: "Patryk Niedbalski",
+      url: `${BASE_URL}/${locale}`,
+      siteName: "ITPapi",
       title: t("title"),
       description: t("description"),
     },
@@ -124,8 +127,9 @@ export async function generateMetadata({
     alternates: {
       canonical: `${BASE_URL}/${locale}`,
       languages: {
-        en: `${BASE_URL}/en`,
         pl: `${BASE_URL}/pl`,
+        en: `${BASE_URL}/en`,
+        "x-default": `${BASE_URL}/pl`,
       },
     },
   };
@@ -163,8 +167,8 @@ const jsonLdPerson = {
   ],
   offers: {
     "@type": "Offer",
-    description: "Freelance and contract web development services",
-    areaServed: "Worldwide",
+    description: "Websites, custom systems and process automation for businesses",
+    areaServed: ["Warszawa", "Polska"],
   },
 };
 
