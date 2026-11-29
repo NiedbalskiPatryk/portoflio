@@ -175,6 +175,11 @@ const EstimateSection: React.FC<EstimateSectionProps> = () => {
             aria-label={t("summary.eyebrow")}
             sx={{
               minWidth: 0,
+              // Size to content instead of stretching to the cards column;
+              // stick on desktop so the summary stays visible while picking extras.
+              alignSelf: "start",
+              position: { md: "sticky" },
+              top: { md: "6rem" },
               bgcolor: "inverse.background",
               color: "#ffffff",
               borderRadius: "1.5rem",
