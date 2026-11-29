@@ -128,12 +128,6 @@
         "summary": "Strona studia nagraniowego z Warszawy: mocna typografia, klimat studia i prosta droga do rezerwacji sesji.",
         "role": "Projekt freelance",
         "kind": "Studio nagraniowe"
-      },
-      "naked": {
-        "name": "Naked Food",
-        "summary": "Strona cateringu z charakterem w stylu magazynu: oferta w czterech kategoriach, galeria realizacji i kontakt w sprawie eventów.",
-        "role": "Projekt freelance",
-        "kind": "Catering"
       }
     },
     "inProgress": "W trakcie",
