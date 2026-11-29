@@ -74,10 +74,14 @@ export default function Header() {
                 color="primary"
                 size="small"
                 sx={{
-                  display: { xs: "none", md: "inline-flex" },
-                  py: "0.8rem",
-                  px: "1.3rem",
-                  fontSize: "0.92rem",
+                  // Visible on every breakpoint so contact is always one tap away;
+                  // mobile gets a shorter label to fit next to the menu button.
+                  display: "inline-flex",
+                  whiteSpace: "nowrap",
+                  minHeight: 44,
+                  py: { xs: "0.55rem", md: "0.8rem" },
+                  px: { xs: "1rem", md: "1.3rem" },
+                  fontSize: { xs: "0.88rem", md: "0.92rem" },
                   "&:focus-visible": {
                     outline: "2px solid",
                     outlineColor: "text.primary",
@@ -85,7 +89,12 @@ export default function Header() {
                   },
                 }}
               >
-                {cta.label}
+                <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>
+                  {cta.label}
+                </Box>
+                <Box component="span" sx={{ display: { xs: "inline", sm: "none" } }}>
+                  {tNav("contact")}
+                </Box>
               </Button>
 
               <IconButton
