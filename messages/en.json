@@ -1171,7 +1171,7 @@
   },
   "estimate": {
     "heading": "What do you need?",
-    "description": "Pick a project type and extras — I'll prepare a message for you to send.",
+    "description": "Pick a service and extras — you'll see the starting price, timeline, and a ready-to-send message.",
     "typeLegend": "Project type",
     "extrasLegend": "Anything else?",
     "types": {
@@ -1187,21 +1187,21 @@
         "price": "from 4,500 PLN",
         "summaryPrice": "from 4,500 PLN",
         "time": "ready in 2–3 weeks",
-        "description": "Several pages and a panel where you manage the content yourself."
+        "description": "A business website with a simple panel where you update copy, pricing and projects yourself."
       },
       "automation": {
         "label": "Process automation",
         "price": "from 1,500 PLN",
         "summaryPrice": "from 1,500 PLN",
         "time": "timing depends on scope",
-        "description": "Enquiries, quotes and reports handle themselves, with no data retyping."
+        "description": "I take repetitive manual work off your plate: enquiries and quotes, connected tools, reports and AI assistants."
       },
       "custom": {
         "label": "Custom system",
         "price": "quote",
         "summaryPrice": "custom quote",
         "time": "timeline after a call",
-        "description": "Bookings, panels, payments, integrations."
+        "description": "An app built around your business: bookings, client or team portals, payments and integrations."
       }
     },
     "extras": {
@@ -1209,10 +1209,10 @@
       "cms": "Edit content yourself",
       "pay": "Online payments",
       "en": "Additional language version",
-      "auto": "Automation (emails, reports)",
-      "care": "Ongoing care (from 199 PLN/month)"
+      "auto": "Website automation (alerts, CRM)",
+      "care": "Ongoing care after launch (from 199 PLN/mo)"
     },
-    "note": "All prices are net (excl. VAT). Every project includes one month of free post-launch support. I'll prepare an exact quote after a short call.",
+    "note": "All prices are net (excl. VAT). Every project includes 1 month of free post-launch support. I'll prepare an exact quote and timeline after a short call — you know what you pay for and when.",
     "summary": {
       "eyebrow": "Your choice",
       "cta": "Send this enquiry",

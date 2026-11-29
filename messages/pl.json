@@ -1193,7 +1193,7 @@
   },
   "estimate": {
     "heading": "Czego potrzebujesz?",
-    "description": "Wybierz rodzaj projektu i dodatki — przygotuję dla Ciebie wiadomość do wysłania.",
+    "description": "Wybierz usługę i dodatki — od razu zobaczysz orientacyjną cenę, czas realizacji i gotową wiadomość do wysłania.",
     "typeLegend": "Rodzaj projektu",
     "extrasLegend": "Co jeszcze?",
     "types": {
@@ -1209,21 +1209,21 @@
         "price": "od 4 500 zł",
         "summaryPrice": "od 4 500 zł",
         "time": "gotowa w 2–3 tygodnie",
-        "description": "Wiele podstron i panel, w którym sam zarządzasz treściami."
+        "description": "Strona firmowa z prostym panelem, w którym sam zmieniasz teksty, ofertę i realizacje."
       },
       "automation": {
         "label": "Automatyzacja procesu",
         "price": "od 1 500 zł",
         "summaryPrice": "od 1 500 zł",
         "time": "czas zależy od zakresu",
-        "description": "Zapytania, oferty i raporty obsługują się same, a dane nie wymagają przepisywania."
+        "description": "Przejmuję powtarzalną, ręczną robotę: obsługę zapytań i ofert, połączenie narzędzi, raporty i asystentów AI."
       },
       "custom": {
         "label": "System na miarę",
         "price": "wycena",
         "summaryPrice": "wycena indywidualna",
         "time": "harmonogram po rozmowie",
-        "description": "Rezerwacje, panele, płatności, integracje."
+        "description": "Aplikacja pod Twoją firmę: rezerwacje, panele dla klientów lub pracowników, płatności i integracje."
       }
     },
     "extras": {
@@ -1231,10 +1231,10 @@
       "cms": "Samodzielna edycja treści",
       "pay": "Płatności online",
       "en": "Wersja angielska",
-      "auto": "Automatyzacja (maile, raporty)",
-      "care": "Opieka po wdrożeniu (od 199 zł/mies.)"
+      "auto": "Automatyzacja przy stronie (powiadomienia, CRM)",
+      "care": "Stała opieka po starcie (od 199 zł/mies.)"
     },
-    "note": "Podane ceny są kwotami netto. Do każdego projektu miesiąc wsparcia po wdrożeniu gratis. Dokładną wycenę przygotuję po krótkiej rozmowie.",
+    "note": "Podane ceny są kwotami netto. Do każdego projektu dostajesz 1 miesiąc wsparcia po wdrożeniu gratis. Dokładną wycenę i harmonogram przygotuję po krótkiej rozmowie — z góry wiesz, ile płacisz i kiedy.",
     "summary": {
       "eyebrow": "Twój wybór",
       "cta": "Wyślij to zapytanie",
