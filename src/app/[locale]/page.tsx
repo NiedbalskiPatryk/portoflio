@@ -124,24 +124,6 @@ export default async function Home() {
           { type: "image" as const, src: "/saska4.webp" },
         ],
       },
-      {
-        id: "naked",
-        name: t("projects.items.naked.name"),
-        kind: t("projects.items.naked.kind"),
-        summary: t("projects.items.naked.summary"),
-        role: t("projects.items.naked.role"),
-        statusLabel: t("projects.inProgress"),
-        tags: ["Next.js", "React", "Responsive Design"],
-        previewImage: "/naked.webp",
-        links: [
-          { href: "https://naked-xi.vercel.app/", label: t("projects.links.preview") },
-        ],
-        media: [
-          { type: "image" as const, src: "/naked.webp" },
-          { type: "image" as const, src: "/naked2.webp" },
-          { type: "image" as const, src: "/naked3.webp" },
-        ],
-      },
     ],
   };
 

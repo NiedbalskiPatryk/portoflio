@@ -128,12 +128,6 @@
         "summary": "A website for a Warsaw recording studio: bold typography, the studio's atmosphere and a simple path to booking a session.",
         "role": "Freelance project",
         "kind": "Recording studio"
-      },
-      "naked": {
-        "name": "Naked Food",
-        "summary": "A magazine-style website for a catering company with character: an offer in four categories, a gallery of past events and contact for event enquiries.",
-        "role": "Freelance project",
-        "kind": "Catering"
       }
     },
     "inProgress": "In progress",
