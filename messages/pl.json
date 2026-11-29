@@ -156,11 +156,11 @@
       },
       "pricing": {
         "question": "Ile kosztuje strona lub aplikacja?",
-        "answer": "Prosta strona (landing page) kosztuje od 2 000 zł, strona z panelem do zarządzania od 3 500 zł, a systemy na miarę wyceniam indywidualnie (kwoty netto). Po krótkiej rozmowie przygotuję dokładną wycenę z podziałem na etapy."
+        "answer": "Landing page kosztuje od 2 500 zł, strona z panelem do zarządzania od 4 500 zł, automatyzacja procesu od 1 500 zł, a systemy na miarę wyceniam indywidualnie. Opieka po wdrożeniu kosztuje od 199 zł miesięcznie, a pierwszy miesiąc wsparcia jest w cenie projektu (kwoty netto). Po krótkiej rozmowie przygotuję dokładną wycenę z podziałem na etapy."
       },
       "timeline": {
         "question": "Ile trwa realizacja?",
-        "answer": "Prosta strona to zwykle kilka tygodni, większe aplikacje i systemy - odpowiednio dłużej. Realny harmonogram podam po omówieniu zakresu."
+        "answer": "Landing page jest gotowy w 7 dni, strona z panelem w 2–3 tygodnie. Automatyzacje i większe systemy zależą od zakresu. Realny harmonogram podam po omówieniu projektu."
       },
       "collaboration": {
         "question": "Czy możesz pracować z naszym zespołem?",
@@ -1199,21 +1199,31 @@
     "types": {
       "landing": {
         "label": "Landing page",
-        "price": "od 2 000 zł",
-        "summaryPrice": "od 2 000 zł",
+        "price": "od 2 500 zł",
+        "summaryPrice": "od 2 500 zł",
+        "time": "gotowy w 7 dni",
         "description": "Jedna strona, która przedstawia ofertę i zbiera zapytania."
       },
       "panel": {
         "label": "Strona + panel",
-        "price": "od 3 500 zł",
-        "summaryPrice": "od 3 500 zł",
+        "price": "od 4 500 zł",
+        "summaryPrice": "od 4 500 zł",
+        "time": "gotowa w 2–3 tygodnie",
         "description": "Wiele podstron i panel, w którym sam zarządzasz treściami."
+      },
+      "automation": {
+        "label": "Automatyzacja procesu",
+        "price": "od 1 500 zł",
+        "summaryPrice": "od 1 500 zł",
+        "time": "czas zależy od zakresu",
+        "description": "Zapytania, oferty i raporty obsługują się same, a dane nie wymagają przepisywania."
       },
       "custom": {
         "label": "System na miarę",
         "price": "wycena",
         "summaryPrice": "wycena indywidualna",
-        "description": "Rezerwacje, panele, automatyzacje, integracje."
+        "time": "harmonogram po rozmowie",
+        "description": "Rezerwacje, panele, płatności, integracje."
       }
     },
     "extras": {
@@ -1221,9 +1231,10 @@
       "cms": "Samodzielna edycja treści",
       "pay": "Płatności online",
       "en": "Wersja angielska",
-      "auto": "Automatyzacja (maile, raporty)"
+      "auto": "Automatyzacja (maile, raporty)",
+      "care": "Opieka po wdrożeniu (od 199 zł/mies.)"
     },
-    "note": "Podane ceny są kwotami netto. Dokładną wycenę przygotuję po krótkiej rozmowie.",
+    "note": "Podane ceny są kwotami netto. Do każdego projektu miesiąc wsparcia po wdrożeniu gratis. Dokładną wycenę przygotuję po krótkiej rozmowie.",
     "summary": {
       "eyebrow": "Twój wybór",
       "cta": "Wyślij to zapytanie",
