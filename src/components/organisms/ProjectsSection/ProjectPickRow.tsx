@@ -79,6 +79,27 @@ const ProjectPickRow: React.FC<ProjectPickRowProps> = ({
         }}
       >
         {project.name}
+        {project.statusLabel && (
+          <Box
+            component="span"
+            sx={{
+              display: "inline-block",
+              ml: "0.6rem",
+              px: "0.5rem",
+              py: "0.1rem",
+              verticalAlign: "middle",
+              fontSize: "0.72rem",
+              fontWeight: 600,
+              lineHeight: 1.5,
+              whiteSpace: "nowrap",
+              color: "inverse.textSecondary",
+              border: "1px solid #4a4a47",
+              borderRadius: "999px",
+            }}
+          >
+            {project.statusLabel}
+          </Box>
+        )}
       </Box>
       {project.role && (
         <Box

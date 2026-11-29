@@ -7,7 +7,6 @@ import {
   Footer,
   Header,
   HeroSection,
-  MobileContactBar,
   ProcessSection,
   ProjectsSection,
   ServicesSection,
@@ -106,6 +105,43 @@ export default async function Home() {
           { type: "image" as const, src: "/areoactive3.webp" },
         ],
       },
+      {
+        id: "saska",
+        name: t("projects.items.saska.name"),
+        kind: t("projects.items.saska.kind"),
+        summary: t("projects.items.saska.summary"),
+        role: t("projects.items.saska.role"),
+        statusLabel: t("projects.inProgress"),
+        tags: ["React", "Vite", "Responsive Design"],
+        previewImage: "/saska.webp",
+        links: [
+          { href: "https://saska-studio.vercel.app/", label: t("projects.links.preview") },
+        ],
+        media: [
+          { type: "image" as const, src: "/saska.webp" },
+          { type: "image" as const, src: "/saska2.webp" },
+          { type: "image" as const, src: "/saska3.webp" },
+          { type: "image" as const, src: "/saska4.webp" },
+        ],
+      },
+      {
+        id: "naked",
+        name: t("projects.items.naked.name"),
+        kind: t("projects.items.naked.kind"),
+        summary: t("projects.items.naked.summary"),
+        role: t("projects.items.naked.role"),
+        statusLabel: t("projects.inProgress"),
+        tags: ["Next.js", "React", "Responsive Design"],
+        previewImage: "/naked.webp",
+        links: [
+          { href: "https://naked-xi.vercel.app/", label: t("projects.links.preview") },
+        ],
+        media: [
+          { type: "image" as const, src: "/naked.webp" },
+          { type: "image" as const, src: "/naked2.webp" },
+          { type: "image" as const, src: "/naked3.webp" },
+        ],
+      },
     ],
   };
 
@@ -143,7 +179,7 @@ export default async function Home() {
     heading: t("contact.heading"),
     subheading: t("contact.description"),
     infoItems: [
-      { label: t("contact.info.email"), value: "patrykitpapi@gmail.com", href: "mailto:patrykitpapi@gmail.com" },
+      { label: t("contact.info.email"), value: "kontakt@itpapi.pl", href: "mailto:kontakt@itpapi.pl" },
       { label: t("contact.info.phone"), value: "+48 507 486 286", href: "tel:+48507486286" },
       { label: t("contact.info.linkedin"), value: "linkedin.com/in/patryk-niedbalski", href: LINKEDIN_URL },
     ],
@@ -176,7 +212,7 @@ export default async function Home() {
       { id: "faqs", label: t("nav.faq"), href: "#faqs" },
     ],
     contactItems: [
-      { id: "email", label: t("contact.info.email"), value: "patrykitpapi@gmail.com", href: "mailto:patrykitpapi@gmail.com" },
+      { id: "email", label: t("contact.info.email"), value: "kontakt@itpapi.pl", href: "mailto:kontakt@itpapi.pl" },
       { id: "phone", label: t("contact.info.phone"), value: "+48 507 486 286", href: "tel:+48507486286" },
       { id: "address", label: t("contact.info.address"), value: t("contact.info.addressValue") },
     ],
@@ -205,7 +241,6 @@ export default async function Home() {
       </main>
 
       <Footer {...footerData} taxId="1132813373" />
-      <MobileContactBar />
     </>
   );
 }

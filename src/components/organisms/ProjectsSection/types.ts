@@ -18,6 +18,8 @@ export interface ProjectItem {
   summary?: string;
   /** Role value only (the "My role" label is rendered by the section). */
   role?: string;
+  /** Status badge text, e.g. "In progress". Omit for finished projects. */
+  statusLabel?: string;
   tags?: string[];
   previewImage?: string;
   url?: string;

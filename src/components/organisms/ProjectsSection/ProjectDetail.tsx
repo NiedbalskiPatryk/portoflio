@@ -219,6 +219,26 @@ const ProjectDetail: React.FC<ProjectDetailProps> = ({
           {project.name}
         </Typography>
 
+        {project.statusLabel && (
+          <Box
+            component="span"
+            sx={{
+              alignSelf: "flex-start",
+              mt: "-0.5rem",
+              px: "0.65rem",
+              py: "0.2rem",
+              fontSize: "0.8rem",
+              fontWeight: 600,
+              color: "secondary.main",
+              border: "1px solid",
+              borderColor: "secondary.main",
+              borderRadius: "999px",
+            }}
+          >
+            {project.statusLabel}
+          </Box>
+        )}
+
         {project.summary && (
           <Typography
             sx={{

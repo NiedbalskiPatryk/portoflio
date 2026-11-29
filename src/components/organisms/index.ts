@@ -22,4 +22,3 @@ export { default as ShowRoomDrawer } from "./ShowRoomDrawer";
 export type { ShowRoomProject } from "./ShowRoomDrawer";
 export { default as CookieConsent } from "./CookieConsent";
 export { default as ProcessSection } from "./ProcessSection";
-export { default as MobileContactBar } from "./MobileContactBar";

@@ -95,7 +95,8 @@
     "links": {
       "website": "Strona",
       "appStore": "App Store",
-      "googlePlay": "Google Play"
+      "googlePlay": "Google Play",
+      "preview": "Podgląd"
     },
     "items": {
       "parkiza": {
@@ -121,8 +122,21 @@
         "summary": "Marketplace, na którym gracze kupują i sprzedają skiny CS:GO. Ekwipunek aktualizuje się na bieżąco, a każda transakcja jest zabezpieczona.",
         "role": "Tech Lead",
         "kind": "Marketplace"
+      },
+      "saska": {
+        "name": "Saska Studio",
+        "summary": "Strona studia nagraniowego z Warszawy: mocna typografia, klimat studia i prosta droga do rezerwacji sesji.",
+        "role": "Projekt freelance",
+        "kind": "Studio nagraniowe"
+      },
+      "naked": {
+        "name": "Naked Food",
+        "summary": "Strona cateringu z charakterem w stylu magazynu: oferta w czterech kategoriach, galeria realizacji i kontakt w sprawie eventów.",
+        "role": "Projekt freelance",
+        "kind": "Catering"
       }
     },
+    "inProgress": "W trakcie",
     "roleLabel": "Moja rola",
     "headingAccent": "Pokazuję.",
     "selected": "Wybrany projekt: {name}",
@@ -182,7 +196,7 @@
       },
       "status": {
         "success": "Dzięki! Wiadomość dotarła - odezwę się wkrótce. Potwierdzenie wysłałem też na Twój e-mail.",
-        "error": "Nie udało się wysłać wiadomości. Napisz bezpośrednio na patrykitpapi@gmail.com albo zadzwoń: +48 507 486 286."
+        "error": "Nie udało się wysłać wiadomości. Napisz bezpośrednio na kontakt@itpapi.pl albo zadzwoń: +48 507 486 286."
       },
       "privacyNotice": "Administratorem danych jest Patryk Niedbalski. Szczegóły w <link>polityce prywatności</link>."
     },
@@ -1115,7 +1129,7 @@
     "sections": {
       "controller": {
         "heading": "1. Administrator danych",
-        "body": "Administratorem Twoich danych osobowych jest Patryk Niedbalski, NIP: 1132813373, Warszawa, Polska (serwis ITPapi, www.itpapi.pl).\n\nKontakt w sprawach danych osobowych: patrykitpapi@gmail.com."
+        "body": "Administratorem Twoich danych osobowych jest Patryk Niedbalski, NIP: 1132813373, Warszawa, Polska (serwis ITPapi, www.itpapi.pl).\n\nKontakt w sprawach danych osobowych: kontakt@itpapi.pl."
       },
       "data": {
         "heading": "2. Jakie dane zbieram i po co",
@@ -1139,7 +1153,7 @@
       },
       "rights": {
         "heading": "7. Twoje prawa",
-        "body": "Masz prawo do: dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie.\n\nJeśli przetwarzanie opiera się na zgodzie, możesz ją wycofać w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania dokonanego przed jej wycofaniem.\n\nMasz też prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa).\n\nAby skorzystać z praw, napisz na: patrykitpapi@gmail.com."
+        "body": "Masz prawo do: dostępu do danych, ich sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz wniesienia sprzeciwu wobec przetwarzania opartego na prawnie uzasadnionym interesie.\n\nJeśli przetwarzanie opiera się na zgodzie, możesz ją wycofać w dowolnym momencie, bez wpływu na zgodność z prawem przetwarzania dokonanego przed jej wycofaniem.\n\nMasz też prawo wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (ul. Stawki 2, 00-193 Warszawa).\n\nAby skorzystać z praw, napisz na: kontakt@itpapi.pl."
       },
       "voluntary": {
         "heading": "8. Dobrowolność podania danych",
@@ -1176,11 +1190,6 @@
         "text": "Wdrażam stronę na Twojej domenie i sprawdzam, czy wszystko działa."
       }
     }
-  },
-  "mobileCta": {
-    "label": "Szybki kontakt",
-    "text": "Masz projekt?",
-    "button": "Napisz do mnie"
   },
   "estimate": {
     "heading": "Czego potrzebujesz?",
