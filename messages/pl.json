@@ -18,7 +18,7 @@
     "location": "Warszawa, Polska",
     "greeting": "Cześć, jestem Patryk",
     "role": "Full-Stack Developer",
-    "description": "Jestem Patryk, full-stack developer z Warszawy. Od landing page'a po system rezerwacji — projektuję, buduję i wdrażam całość.",
+    "description": "Jestem Patryk, full-stack developer z Warszawy. Projektuję, buduję i wdrażam strony i aplikacje — od landing page'a po system rezerwacji.",
     "primaryCTA": "Sprawdź, ile to kosztuje",
     "secondaryCTA": "Zobacz realizacje",
     "techLabel": "Technologie, z którymi pracuję",
@@ -67,7 +67,7 @@
     "stackLabel": "Technologie"
   },
   "services": {
-    "heading": "Czym mogę Ci pomóc",
+    "heading": "W czym mogę Ci pomóc",
     "description": "Nowa strona, system na zamówienie albo poprawa tego, co już działa - zajmę się całością, od pomysłu do wdrożenia.",
     "items": {
       "frontend": {
