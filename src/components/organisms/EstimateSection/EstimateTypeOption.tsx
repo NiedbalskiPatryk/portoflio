@@ -6,6 +6,7 @@ import Box from "@mui/material/Box";
 interface EstimateTypeOptionProps {
   label: string;
   price: string;
+  time: string;
   description: string;
   selected: boolean;
   onSelect: () => void;
@@ -15,6 +16,7 @@ interface EstimateTypeOptionProps {
 const EstimateTypeOption: React.FC<EstimateTypeOptionProps> = ({
   label,
   price,
+  time,
   description,
   selected,
   onSelect,
@@ -59,6 +61,12 @@ const EstimateTypeOption: React.FC<EstimateTypeOptionProps> = ({
       }}
     >
       {price}
+    </Box>
+    <Box
+      component="span"
+      sx={{ fontSize: "0.8rem", fontWeight: 600, opacity: 0.7 }}
+    >
+      {time}
     </Box>
     <Box
       component="span"

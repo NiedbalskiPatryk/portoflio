@@ -156,11 +156,11 @@
       },
       "pricing": {
         "question": "How much does a website or app cost?",
-        "answer": "A simple landing page starts at 2,000 PLN, a website with a management panel at 3,500 PLN, and custom systems are quoted individually (net prices). After a short call I'll prepare an exact quote broken down into stages."
+        "answer": "A landing page starts at 2,500 PLN, a website with a management panel at 4,500 PLN, process automation at 1,500 PLN, and custom systems are quoted individually. Ongoing care starts at 199 PLN per month, and the first month of support is included in every project (net prices). After a short call I'll prepare an exact quote broken down into stages."
       },
       "timeline": {
         "question": "How long does a project take?",
-        "answer": "A simple website usually takes a few weeks; larger apps and systems take longer. I'll give you a realistic timeline once we've discussed the scope."
+        "answer": "A landing page is ready in 7 days, a website with a panel in 2–3 weeks. Automations and larger systems depend on scope. I'll give you a realistic timeline once we've discussed the project."
       },
       "collaboration": {
         "question": "Can you work with our existing team?",
@@ -1171,27 +1171,37 @@
   },
   "estimate": {
     "heading": "What do you need?",
-    "description": "Pick a project type and extras — I'll prepare a message for you to send.",
+    "description": "Pick a service and extras — you'll see the starting price, timeline, and a ready-to-send message.",
     "typeLegend": "Project type",
     "extrasLegend": "Anything else?",
     "types": {
       "landing": {
         "label": "Landing page",
-        "price": "from 2,000 PLN",
-        "summaryPrice": "from 2,000 PLN",
+        "price": "from 2,500 PLN",
+        "summaryPrice": "from 2,500 PLN",
+        "time": "ready in 7 days",
         "description": "One page that presents your offer and collects enquiries."
       },
       "panel": {
         "label": "Website + panel",
-        "price": "from 3,500 PLN",
-        "summaryPrice": "from 3,500 PLN",
-        "description": "Several pages and a panel where you manage the content yourself."
+        "price": "from 4,500 PLN",
+        "summaryPrice": "from 4,500 PLN",
+        "time": "ready in 2–3 weeks",
+        "description": "A business website with a simple panel where you update copy, pricing and projects yourself."
+      },
+      "automation": {
+        "label": "Process automation",
+        "price": "from 1,500 PLN",
+        "summaryPrice": "from 1,500 PLN",
+        "time": "timing depends on scope",
+        "description": "I take repetitive manual work off your plate: enquiries and quotes, connected tools, reports and AI assistants."
       },
       "custom": {
         "label": "Custom system",
         "price": "quote",
         "summaryPrice": "custom quote",
-        "description": "Bookings, panels, automations, integrations."
+        "time": "timeline after a call",
+        "description": "An app built around your business: bookings, client or team portals, payments and integrations."
       }
     },
     "extras": {
@@ -1199,9 +1209,10 @@
       "cms": "Edit content yourself",
       "pay": "Online payments",
       "en": "Additional language version",
-      "auto": "Automation (emails, reports)"
+      "auto": "Website automation (alerts, CRM)",
+      "care": "Ongoing care after launch (from 199 PLN/mo)"
     },
-    "note": "All prices are net (excl. VAT). I'll prepare an exact quote after a short call.",
+    "note": "All prices are net (excl. VAT). Every project includes 1 month of free post-launch support. I'll prepare an exact quote and timeline after a short call — you know what you pay for and when.",
     "summary": {
       "eyebrow": "Your choice",
       "cta": "Send this enquiry",

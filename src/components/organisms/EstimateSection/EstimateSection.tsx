@@ -11,8 +11,8 @@ import { dispatchContactPrefill } from "@/components/organisms/ContactForm/prefi
 import EstimateExtraChip from "./EstimateExtraChip";
 import EstimateTypeOption from "./EstimateTypeOption";
 
-const TYPE_IDS = ["landing", "panel", "custom"] as const;
-const EXTRA_IDS = ["form", "cms", "pay", "en", "auto"] as const;
+const TYPE_IDS = ["landing", "panel", "automation", "custom"] as const;
+const EXTRA_IDS = ["form", "cms", "pay", "en", "auto", "care"] as const;
 
 type TypeId = (typeof TYPE_IDS)[number];
 type ExtraId = (typeof EXTRA_IDS)[number];
@@ -32,6 +32,7 @@ const EstimateSection: React.FC<EstimateSectionProps> = () => {
     pay: false,
     en: false,
     auto: false,
+    care: false,
   });
   const [sent, setSent] = React.useState(false);
 
@@ -126,7 +127,7 @@ const EstimateSection: React.FC<EstimateSectionProps> = () => {
                 display: "grid",
                 gridTemplateColumns: {
                   xs: "minmax(0, 1fr)",
-                  sm: "repeat(auto-fit, minmax(13rem, 1fr))",
+                  sm: "repeat(2, minmax(0, 1fr))",
                 },
                 gap: "0.75rem",
               }}
@@ -136,6 +137,7 @@ const EstimateSection: React.FC<EstimateSectionProps> = () => {
                   key={id}
                   label={t(`types.${id}.label`)}
                   price={t(`types.${id}.price`)}
+                  time={t(`types.${id}.time`)}
                   description={t(`types.${id}.description`)}
                   selected={type === id}
                   onSelect={() => handleSelectType(id)}
@@ -210,6 +212,12 @@ const EstimateSection: React.FC<EstimateSectionProps> = () => {
                 }}
               >
                 {t(`types.${type}.summaryPrice`)}
+              </Typography>
+              <Typography
+                component="span"
+                sx={{ fontSize: "0.9rem", color: "inverse.textSecondary" }}
+              >
+                {t(`types.${type}.time`)}
               </Typography>
             </Box>
             <Box
