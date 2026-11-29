@@ -6,6 +6,7 @@ const alternatesFor = (path: string) => ({
   languages: {
     en: `${BASE_URL}/en${path}`,
     pl: `${BASE_URL}/pl${path}`,
+    "x-default": `${BASE_URL}/pl${path}`,
   },
 });
 
