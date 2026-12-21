@@ -137,7 +137,7 @@ export default async function Home() {
       t("about.bio.paragraph3"),
     ],
     availability: t("about.bio.availability"),
-    roles: ["Full-Stack Developer", "Tech Lead", "Project Leader", "Backend Developer"],
+    roles: ["Full-Stack Developer", "Project Leader", "Backend Developer"],
     technologies: TECHNOLOGIES,
     primaryCTA: { label: t("about.cta"), href: "#contact" },
     secondaryCTA: { label: t("about.linkedinCTA"), href: LINKEDIN_URL },

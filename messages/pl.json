@@ -119,8 +119,8 @@
       },
       "skinscartel": {
         "name": "SkinsCartel",
-        "summary": "Marketplace, na którym gracze kupują i sprzedają skiny CS:GO. Ekwipunek aktualizuje się na bieżąco, a każda transakcja jest zabezpieczona.",
-        "role": "Tech Lead",
+        "summary": "Marketplace, na którym gracze kupują i sprzedają skiny CS2. Ekwipunek aktualizuje się na bieżąco, a każda transakcja jest zabezpieczona.",
+        "role": "Full-Stack Developer",
         "kind": "Marketplace"
       },
       "saska": {
