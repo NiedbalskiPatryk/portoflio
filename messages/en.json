@@ -119,8 +119,8 @@
       },
       "skinscartel": {
         "name": "SkinsCartel",
-        "summary": "A marketplace where players buy and sell CS:GO skins. Inventory updates in real time and every transaction is secured.",
-        "role": "Tech Lead",
+        "summary": "A marketplace where players buy and sell CS2 skins. Inventory updates in real time and every transaction is secured.",
+        "role": "Full-Stack Developer",
         "kind": "Marketplace"
       },
       "saska": {
