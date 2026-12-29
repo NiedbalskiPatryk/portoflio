@@ -99,6 +99,12 @@
       "preview": "Preview"
     },
     "items": {
+      "skinsapi": {
+        "name": "Skins API",
+        "summary": "My own SaaS: a REST API that returns a player's CS2 inventory from a Steam ID, including skins Steam's public inventory hides. Usage-based plans with a free tier.",
+        "role": "Founder & Developer",
+        "kind": "SaaS · REST API"
+      },
       "parkiza": {
         "name": "Parkiza",
         "summary": "An app where people pick a date, a time and a free parking spot, then manage their own bookings. The system handles thousands of reservations.",
