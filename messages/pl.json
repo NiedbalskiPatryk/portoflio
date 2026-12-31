@@ -99,12 +99,6 @@
       "preview": "Podgląd"
     },
     "items": {
-      "skinsapi": {
-        "name": "Skins API",
-        "summary": "Mój własny SaaS: REST API, które na podstawie Steam ID zwraca ekwipunek CS2 gracza, łącznie ze skinami ukrytymi w publicznym ekwipunku Steam. Plany rozliczane za użycie, z darmowym pakietem.",
-        "role": "Founder & Developer",
-        "kind": "SaaS · REST API"
-      },
       "parkiza": {
         "name": "Parkiza",
         "summary": "Aplikacja, w której użytkownik wybiera datę, godzinę i wolne miejsce parkingowe, a potem sam zarządza swoimi rezerwacjami. System obsługuje tysiące rezerwacji.",

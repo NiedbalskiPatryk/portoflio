@@ -40,19 +40,6 @@ export default async function Home() {
     visitSiteLabel: t("projects.visitSite"),
     projects: [
       {
-        id: "skinsapi",
-        name: t("projects.items.skinsapi.name"),
-        kind: t("projects.items.skinsapi.kind"),
-        summary: t("projects.items.skinsapi.summary"),
-        role: t("projects.items.skinsapi.role"),
-        tags: ["Node.js", "Hono", "PostgreSQL", "Redis", "TypeScript"],
-        previewImage: "/skinsapi.jpg",
-        links: [
-          { href: "https://skinsapi.com/", label: t("projects.links.website") },
-        ],
-        media: [{ type: "image" as const, src: "/skinsapi.jpg" }],
-      },
-      {
         id: "parkiza",
         name: t("projects.items.parkiza.name"),
         kind: t("projects.items.parkiza.kind"),
